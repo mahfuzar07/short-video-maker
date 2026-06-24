@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+	.preloader-gradient {
+		background: linear-gradient(40deg, #111315, #111315);
+	}
+
+	.style_1 {
+		background: radial-gradient(
+				circle at center,
+				rgba(133, 127, 249, 0.8) 0,
+				rgba(133, 127, 249, 0) 50%
+			)
+			no-repeat;
+	}
+	.style_2 {
+		background: radial-gradient(
+				circle at center,
+				rgba(189, 140, 255, 0.8) 0,
+				rgba(189, 140, 255, 0) 50%
+			)
+			no-repeat;
+	}
+	.style_3 {
+		background: radial-gradient(
+				circle at center,
+				rgba(140, 167, 255, 0.8) 0,
+				rgba(189, 140, 255, 0) 50%
+			)
+			no-repeat;
+	}
+
+	.clip_path_1 {
+		clip-path: polygon(0 0, 90% 1%, 100% 100%, 10% 100%);
+	}
+	.clip_path_2 {
+		clip-path: polygon(10% 0, 100% 0, 90% 100%, 0% 100%);
+	}
+	.clip_path_3 {
+		clip-path: polygon(0 0, 90% 1%, 100% 100%, 10% 100%);
+	}
+	.clip_path_1 {
+		clip-path: polygon(0 0, 90% 1%, 100% 100%, 10% 100%);
+	}
+
+	.shadow_3 {
+		box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+	}
+	.bg_card {
+		background-color: rgba(217, 217, 217, 0.05);
+	}
+}

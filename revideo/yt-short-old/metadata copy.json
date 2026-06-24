@@ -1,0 +1,464 @@
+{
+	"images": [
+		"https://revideo-example-assets.s3.amazonaws.com/12c4cb20-36b8-4ccf-a1bd-7a68b6b47173/image-0.png",
+		"https://revideo-example-assets.s3.amazonaws.com/12c4cb20-36b8-4ccf-a1bd-7a68b6b47173/image-1.png",
+		"https://revideo-example-assets.s3.amazonaws.com/12c4cb20-36b8-4ccf-a1bd-7a68b6b47173/image-2.png",
+		"https://revideo-example-assets.s3.amazonaws.com/12c4cb20-36b8-4ccf-a1bd-7a68b6b47173/image-3.png",
+		"https://revideo-example-assets.s3.amazonaws.com/12c4cb20-36b8-4ccf-a1bd-7a68b6b47173/image-4.png"
+	],
+	"audioUrl": "http://localhost:3000/assets/audio/e2062dfd-648f-4709-bfbc-1d12b1b4d400.mp3",
+	"words": [
+		{"word": "did", "start": 0.08, "end": 0.32, "confidence": 0.66109335, "punctuated_word": "Did"},
+		{"word": "you", "start": 0.32, "end": 0.48, "confidence": 0.9999732, "punctuated_word": "you"},
+		{
+			"word": "know",
+			"start": 0.48,
+			"end": 0.79999995,
+			"confidence": 0.9999819,
+			"punctuated_word": "know"
+		},
+		{
+			"word": "that",
+			"start": 0.79999995,
+			"end": 1.12,
+			"confidence": 0.9997161,
+			"punctuated_word": "that"
+		},
+		{"word": "the", "start": 1.12, "end": 1.36, "confidence": 0.9992994, "punctuated_word": "the"},
+		{
+			"word": "taj",
+			"start": 1.36,
+			"end": 1.8399999,
+			"confidence": 0.9999875,
+			"punctuated_word": "Taj"
+		},
+		{
+			"word": "mahal",
+			"start": 1.8399999,
+			"end": 2.34,
+			"confidence": 0.99990463,
+			"punctuated_word": "Mahal"
+		},
+		{"word": "was", "start": 2.56, "end": 2.8, "confidence": 0.9972978, "punctuated_word": "was"},
+		{
+			"word": "built",
+			"start": 2.8,
+			"end": 3.12,
+			"confidence": 0.9997733,
+			"punctuated_word": "built"
+		},
+		{"word": "by", "start": 3.12, "end": 3.36, "confidence": 0.99995744, "punctuated_word": "by"},
+		{
+			"word": "emperor",
+			"start": 3.36,
+			"end": 3.86,
+			"confidence": 0.52204764,
+			"punctuated_word": "Emperor"
+		},
+		{"word": "shah", "start": 4, "end": 4.5, "confidence": 0.999119, "punctuated_word": "Shah"},
+		{
+			"word": "jahan",
+			"start": 4.7999997,
+			"end": 5.12,
+			"confidence": 0.99958265,
+			"punctuated_word": "Jahan"
+		},
+		{"word": "in", "start": 5.12, "end": 5.44, "confidence": 0.9624247, "punctuated_word": "in"},
+		{
+			"word": "memory",
+			"start": 5.44,
+			"end": 5.92,
+			"confidence": 0.9985071,
+			"punctuated_word": "memory"
+		},
+		{"word": "of", "start": 5.92, "end": 6, "confidence": 0.9999223, "punctuated_word": "of"},
+		{
+			"word": "his",
+			"start": 6,
+			"end": 6.3199997,
+			"confidence": 0.99990225,
+			"punctuated_word": "his"
+		},
+		{
+			"word": "beloved",
+			"start": 6.3199997,
+			"end": 6.7999997,
+			"confidence": 0.99968016,
+			"punctuated_word": "beloved"
+		},
+		{
+			"word": "wife",
+			"start": 6.7999997,
+			"end": 7.2799997,
+			"confidence": 0.7622085,
+			"punctuated_word": "wife,"
+		},
+		{
+			"word": "mumtaz",
+			"start": 7.2799997,
+			"end": 7.7799997,
+			"confidence": 0.9997242,
+			"punctuated_word": "Mumtaz"
+		},
+		{
+			"word": "mahal",
+			"start": 7.8399997,
+			"end": 8.34,
+			"confidence": 0.9981775,
+			"punctuated_word": "Mahal?"
+		},
+		{
+			"word": "this",
+			"start": 9.2,
+			"end": 9.5199995,
+			"confidence": 0.9997186,
+			"punctuated_word": "This"
+		},
+		{
+			"word": "iconic",
+			"start": 9.5199995,
+			"end": 10.0199995,
+			"confidence": 0.9996032,
+			"punctuated_word": "iconic"
+		},
+		{
+			"word": "white",
+			"start": 10.16,
+			"end": 10.48,
+			"confidence": 0.9987684,
+			"punctuated_word": "white"
+		},
+		{
+			"word": "marble",
+			"start": 10.48,
+			"end": 10.88,
+			"confidence": 0.9995453,
+			"punctuated_word": "marble"
+		},
+		{
+			"word": "mausoleum",
+			"start": 10.88,
+			"end": 11.38,
+			"confidence": 0.9987634,
+			"punctuated_word": "mausoleum"
+		},
+		{"word": "is", "start": 11.84, "end": 12, "confidence": 0.99904317, "punctuated_word": "is"},
+		{"word": "a", "start": 12, "end": 12.24, "confidence": 0.9999018, "punctuated_word": "a"},
+		{
+			"word": "symbol",
+			"start": 12.24,
+			"end": 12.639999,
+			"confidence": 0.9999926,
+			"punctuated_word": "symbol"
+		},
+		{
+			"word": "of",
+			"start": 12.639999,
+			"end": 12.799999,
+			"confidence": 0.99999225,
+			"punctuated_word": "of"
+		},
+		{
+			"word": "eternal",
+			"start": 12.799999,
+			"end": 13.299999,
+			"confidence": 0.9998646,
+			"punctuated_word": "eternal"
+		},
+		{
+			"word": "love",
+			"start": 13.44,
+			"end": 13.94,
+			"confidence": 0.99975616,
+			"punctuated_word": "love"
+		},
+		{
+			"word": "and",
+			"start": 14.075,
+			"end": 14.235,
+			"confidence": 0.9999497,
+			"punctuated_word": "and"
+		},
+		{
+			"word": "is",
+			"start": 14.235,
+			"end": 14.474999,
+			"confidence": 0.99986136,
+			"punctuated_word": "is"
+		},
+		{
+			"word": "considered",
+			"start": 14.474999,
+			"end": 14.955,
+			"confidence": 0.99983716,
+			"punctuated_word": "considered"
+		},
+		{
+			"word": "one",
+			"start": 14.955,
+			"end": 15.195,
+			"confidence": 0.9681621,
+			"punctuated_word": "one"
+		},
+		{
+			"word": "of",
+			"start": 15.195,
+			"end": 15.275,
+			"confidence": 0.99983513,
+			"punctuated_word": "of"
+		},
+		{
+			"word": "the",
+			"start": 15.275,
+			"end": 15.355,
+			"confidence": 0.99988854,
+			"punctuated_word": "the"
+		},
+		{
+			"word": "most",
+			"start": 15.355,
+			"end": 15.755,
+			"confidence": 0.9998466,
+			"punctuated_word": "most"
+		},
+		{
+			"word": "beautiful",
+			"start": 15.755,
+			"end": 16.255001,
+			"confidence": 0.999879,
+			"punctuated_word": "beautiful"
+		},
+		{
+			"word": "buildings",
+			"start": 16.395,
+			"end": 16.875,
+			"confidence": 0.9997514,
+			"punctuated_word": "buildings"
+		},
+		{
+			"word": "in",
+			"start": 16.875,
+			"end": 17.035,
+			"confidence": 0.9999292,
+			"punctuated_word": "in"
+		},
+		{
+			"word": "the",
+			"start": 17.035,
+			"end": 17.195,
+			"confidence": 0.99995685,
+			"punctuated_word": "the"
+		},
+		{
+			"word": "world",
+			"start": 17.195,
+			"end": 17.695,
+			"confidence": 0.99975264,
+			"punctuated_word": "world."
+		},
+		{
+			"word": "the",
+			"start": 18.075,
+			"end": 18.395,
+			"confidence": 0.9994374,
+			"punctuated_word": "The"
+		},
+		{
+			"word": "taj",
+			"start": 18.395,
+			"end": 18.795,
+			"confidence": 0.9999957,
+			"punctuated_word": "Taj"
+		},
+		{
+			"word": "mahal",
+			"start": 18.795,
+			"end": 19.195,
+			"confidence": 0.99984324,
+			"punctuated_word": "Mahal"
+		},
+		{
+			"word": "took",
+			"start": 19.195,
+			"end": 19.435,
+			"confidence": 0.9992835,
+			"punctuated_word": "took"
+		},
+		{
+			"word": "over",
+			"start": 19.435,
+			"end": 19.755,
+			"confidence": 0.9998847,
+			"punctuated_word": "over"
+		},
+		{
+			"word": "20",
+			"start": 19.755,
+			"end": 20.154999,
+			"confidence": 0.99594927,
+			"punctuated_word": "20"
+		},
+		{
+			"word": "years",
+			"start": 20.154999,
+			"end": 20.395,
+			"confidence": 0.99984825,
+			"punctuated_word": "years"
+		},
+		{
+			"word": "to",
+			"start": 20.395,
+			"end": 20.555,
+			"confidence": 0.9998889,
+			"punctuated_word": "to"
+		},
+		{
+			"word": "complete",
+			"start": 20.555,
+			"end": 21.055,
+			"confidence": 0.9999441,
+			"punctuated_word": "complete"
+		},
+		{
+			"word": "and",
+			"start": 21.195,
+			"end": 21.435,
+			"confidence": 0.96160716,
+			"punctuated_word": "and"
+		},
+		{
+			"word": "is",
+			"start": 21.435,
+			"end": 21.515,
+			"confidence": 0.9985884,
+			"punctuated_word": "is"
+		},
+		{"word": "a", "start": 21.515, "end": 21.755, "confidence": 0.9995732, "punctuated_word": "a"},
+		{
+			"word": "unesco",
+			"start": 21.755,
+			"end": 22.255,
+			"confidence": 0.998454,
+			"punctuated_word": "UNESCO"
+		},
+		{
+			"word": "world",
+			"start": 22.314999,
+			"end": 22.634998,
+			"confidence": 0.91701674,
+			"punctuated_word": "World"
+		},
+		{
+			"word": "heritage",
+			"start": 22.634998,
+			"end": 23.134998,
+			"confidence": 0.9977848,
+			"punctuated_word": "Heritage"
+		},
+		{
+			"word": "site",
+			"start": 23.195,
+			"end": 23.695,
+			"confidence": 0.83803225,
+			"punctuated_word": "Site."
+		},
+		{
+			"word": "its",
+			"start": 23.915,
+			"end": 24.154999,
+			"confidence": 0.9909406,
+			"punctuated_word": "Its"
+		},
+		{
+			"word": "intricate",
+			"start": 24.154999,
+			"end": 24.634998,
+			"confidence": 0.9998634,
+			"punctuated_word": "intricate"
+		},
+		{
+			"word": "design",
+			"start": 24.634998,
+			"end": 25.035,
+			"confidence": 0.9999362,
+			"punctuated_word": "design"
+		},
+		{
+			"word": "and",
+			"start": 25.035,
+			"end": 25.355,
+			"confidence": 0.99986327,
+			"punctuated_word": "and"
+		},
+		{
+			"word": "stunning",
+			"start": 25.355,
+			"end": 25.755,
+			"confidence": 0.99985313,
+			"punctuated_word": "stunning"
+		},
+		{
+			"word": "architecture",
+			"start": 25.755,
+			"end": 26.255,
+			"confidence": 0.9996424,
+			"punctuated_word": "architecture"
+		},
+		{
+			"word": "continue",
+			"start": 26.555,
+			"end": 26.955,
+			"confidence": 0.9897614,
+			"punctuated_word": "continue"
+		},
+		{
+			"word": "to",
+			"start": 26.955,
+			"end": 27.115,
+			"confidence": 0.9999449,
+			"punctuated_word": "to"
+		},
+		{
+			"word": "mesmerize",
+			"start": 27.115,
+			"end": 27.615,
+			"confidence": 0.87584984,
+			"punctuated_word": "mesmerize"
+		},
+		{
+			"word": "visitors",
+			"start": 27.835,
+			"end": 28.335,
+			"confidence": 0.9999467,
+			"punctuated_word": "visitors"
+		},
+		{
+			"word": "from",
+			"start": 28.555,
+			"end": 28.794998,
+			"confidence": 0.99954057,
+			"punctuated_word": "from"
+		},
+		{
+			"word": "around",
+			"start": 28.794998,
+			"end": 29.115,
+			"confidence": 0.99968886,
+			"punctuated_word": "around"
+		},
+		{
+			"word": "the",
+			"start": 29.115,
+			"end": 29.275,
+			"confidence": 0.9996605,
+			"punctuated_word": "the"
+		},
+		{
+			"word": "globe",
+			"start": 29.275,
+			"end": 29.775,
+			"confidence": 0.9994563,
+			"punctuated_word": "globe."
+		}
+	]
+}
